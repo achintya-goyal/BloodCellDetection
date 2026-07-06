@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+
+# PyCharm
+.idea/
+
+# YOLO outputs
+runs/
+
+# Model weights
+*.pt
+
+# OS
+.DS_Store
+Thumbs.db

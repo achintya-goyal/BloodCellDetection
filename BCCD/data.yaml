@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 3
+names: ['0', '1', '2']
+
+roboflow:
+  workspace: medini-bora
+  project: bccd-eq51l
+  version: 1
+  license: Public Domain
+  url: https://universe.roboflow.com/medini-bora/bccd-eq51l/dataset/1
